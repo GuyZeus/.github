@@ -38,7 +38,7 @@
 
 [![博客](https://img.shields.io/badge/博客-blog.guyzeus.top-0EA5E9?style=flat-square&logo=internetexplorer&logoColor=white)](https://blog.guyzeus.top)
 [![GitHub](https://img.shields.io/badge/GitHub-@GuyZeus-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/GuyZeus)
-[![Email](https://img.shields.io/badge/Email-GuyZeus%40mail.timxy.com-D14836?style=flat-square&logo=maildotru&logoColor=white)](mailto:ziaoguo69@gmail.com)
+[![Email](https://img.shields.io/badge/Email-ziaoguo69%40gmail.com-D14836?style=flat-square&logo=maildotru&logoColor=white)](mailto:ziaoguo69@gmail.com)
 
 ---
 
